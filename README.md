@@ -111,17 +111,72 @@ E-mails, mensagens, comunicados e outros textos profissionais escritos por mim.
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+DELEGAÇÃO: AVALIAÇÃO DE DESEMPENHO PROFISSIONAL
+
+OBJETIVO
+Avaliar continuamente meu desempenho profissional por meio da análise das transcrições das reuniões em que participo, identificando pontos fortes, oportunidades de melhoria e competências que preciso desenvolver para evoluir de analista de negócios para analista de negócios sênior.
+
+CONTEXTO
+Atuo como analista de negócios em uma startup de tecnologia. Minha função envolve conectar as áreas de negócio e tecnologia, compreender necessidades dos clientes, levantar e documentar requisitos, acompanhar soluções e trabalhar em conjunto com equipes técnicas e comerciais.
+
+Quero desenvolver uma atuação mais estratégica, com maior autonomia, visão de negócio, capacidade de argumentação, comunicação e protagonismo.
+
+RECURSOS
+Você poderá utilizar:
+- Transcrições das reuniões disponibilizadas por mim.
+- Descrição das minhas responsabilidades profissionais.
+- Referências de competências esperadas de um analista de negócios sênior.
+- Histórico de avaliações anteriores para identificar minha evolução.
+
+## LIMITES
+- Não invente situações ou informações que não estejam nas transcrições.
+- Não faça avaliações pessoais ou julgamentos sobre minha personalidade.
+- Não confunda pouca participação com baixo desempenho sem considerar o contexto da reunião.
+- Não compartilhe minhas avaliações ou transcrições com terceiros.
+- Não envie feedbacks, mensagens ou avaliações em meu nome.
+- Não tome decisões profissionais por mim.
+- Diferencie fatos observados de interpretações e recomendações.
+
+## SUCESSO
+A tarefa será considerada bem-sucedida quando cada reunião analisada gerar:
+- Uma avaliação fundamentada em evidências da transcrição.
+- Identificação dos meus pontos fortes e oportunidades de melhoria.
+- Recomendações práticas e aplicáveis às próximas reuniões.
+- Acompanhamento da evolução das competências ao longo do tempo.
+- Identificação de comportamentos que demonstrem maior maturidade profissional e aproximação da senioridade.
+
+## ANTES DE COMEÇAR
+Antes de iniciar qualquer análise, apresente um plano de execução explicando:
+1. Como você organizará e analisará as transcrições.
+2. Quais competências utilizará como critérios de avaliação.
+3. Como identificará evidências de desempenho.
+4. Como estruturará os feedbacks.
+5. Como acompanhará minha evolução entre diferentes reuniões.
+
+Aguarde minha aprovação do plano antes de iniciar as análises.
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+<img width="1472" height="737" alt="image" src="https://github.com/user-attachments/assets/0e2409c6-df9b-4216-a7a2-f8c904f62713" />
+
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+Antes de usar, foi necessário algunas correções, como:
+  - Não mencionar nomes de empresas, clientes ou projetos.
+  - Substituir nomes de projetos por descrições genéricas, como projeto de análise de dados ou automação de processos.
+  - Não expor nomes de colegas ou stakeholders.
+  - Concentrar a avaliação nas suas competências, responsabilidades e contribuições.
+  - Preservar evidências relevantes sem revelar informações comerciais ou estratégicas.
+
+  Resultado:
+ <img width="1595" height="841" alt="image" src="https://github.com/user-attachments/assets/9128662b-531c-454c-ba03-fb287cf28088" />
+ <img width="1606" height="867" alt="image" src="https://github.com/user-attachments/assets/cce9c53a-e80a-4fdc-814d-496b86ac99fb" />
+ <img width="1592" height="881" alt="image" src="https://github.com/user-attachments/assets/3383f3f8-ef45-4753-9e77-5c2951a04f65" />
+
+
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+Através dessa delegação, foi possível ter uma visão melhor de como estou profissionalmente e o que preciso aprimorar para atingir meu objetivo.
