@@ -54,7 +54,7 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+_Delegar à IA a análise das transcrições das minhas reuniões para avaliar meu desempenho. O objetivo é me ajudar a evoluir de analista de negócios júnior para analista de negócios sênior._
 
 ### Meus Atalhos
 
