@@ -81,7 +81,31 @@ CONTEÚDO BASE
 ```
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+CONTEXTO
+
+Atuo como analista de negócios em uma startup de tecnologia, fazendo a ponte entre as áreas de negócio e tecnologia. Minha comunicação envolve clientes, desenvolvedores, gestores e outros stakeholders.
+
+INSTRUÇÃO
+
+Avalie meus e-mails e mensagens profissionais, identificando oportunidades de melhoria na comunicação, argumentação, clareza e posicionamento profissional.
+
+OBJETIVO
+
+Desenvolver uma comunicação mais estratégica, objetiva e assertiva, compatível com a atuação de um analista de negócios sênior.
+
+FORMATO
+
+Apresente uma avaliação com:
+- Pontos positivos;
+- Oportunidades de melhoria;
+- Problemas de clareza ou argumentação;
+- Sugestões de aprimoramento;
+- Uma versão revisada, quando necessário.
+Utilize um tom profissional, crítico e construtivo.
+
+CONTEÚDO BASE
+
+E-mails, mensagens, comunicados e outros textos profissionais escritos por mim.
 ```
 
 ### Minha Delegação
