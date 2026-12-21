@@ -61,7 +61,23 @@ _Delegar à IA a análise das transcrições das minhas reuniões para avaliar m
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+CONTEXTO
+Atuo como analista de negócios em uma startup de tecnologia, fazendo a ponte entre as áreas de negócio e tecnologia. Participo de reuniões com clientes, desenvolvedores e stakeholders, sendo responsável por entender necessidades, levantar requisitos e transformá-los em soluções.
+
+INSTRUÇÃO
+Analise as transcrições das reuniões em que participo, avaliando meu desempenho, minha comunicação, meu posicionamento e minha capacidade de atuar como analista de negócios.
+
+OBJETIVO
+Identificar meus pontos fortes e oportunidades de melhoria, desenvolvendo as competências necessárias para me tornar um analista de negócios sênior.
+
+FORMATO
+Entregue uma avaliação em tópicos, com tom direto, profissional, crítico e construtivo, apresentando exemplos reais da reunião e sugestões práticas de melhoria.
+
+CONTEÚDO BASE
+- Transcrições das reuniões;
+- Minhas responsabilidades profissionais;
+- Competências esperadas de um analista de negócios sênior;
+- Avaliações de reuniões anteriores.
 ```
 
 ```text
